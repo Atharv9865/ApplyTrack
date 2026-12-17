@@ -18,6 +18,10 @@ logs/
 *.log
 npm-debug.log*
 
+# Local test binary caches
+.cache/
+server/.cache/
+
 # Editor and OS files
 .DS_Store
 Thumbs.db
