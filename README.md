@@ -129,7 +129,8 @@ ApplyTrack/
     ├── package.json
     ├── server.js
     ├── config/
-    │   └── db.js
+    │   ├── db.js
+    │   └── env.js
     ├── controllers/
     │   ├── applicationController.js
     │   └── authController.js
@@ -204,7 +205,7 @@ npm install --prefix client
 Never commit `.env` files or real credentials. Create local `.env` files from the provided examples:
 
 ### Backend (`server/.env`)
-Copy `server/.env.example` to `server/.env`:
+Copy `server/.env.example` to `server/.env` (for example, `cp server/.env.example server/.env` or `Copy-Item server/.env.example server/.env` in PowerShell) and fill in your local values:
 ```env
 PORT=5000
 MONGODB_URI=mongodb+srv://<username>:<password>@<cluster-url>/applytrack?retryWrites=true&w=majority
@@ -213,6 +214,14 @@ JWT_EXPIRES_IN=7d
 CLIENT_URL=http://localhost:5173
 NODE_ENV=development
 ```
+
+Required backend variables:
+- `PORT`: Express server port (default `5000`).
+- `MONGODB_URI`: MongoDB Atlas SRV connection string.
+- `JWT_SECRET`: Secret key used to sign and verify JWT cookies.
+- `JWT_EXPIRES_IN`: JWT and cookie lifetime (default `7d`).
+- `CLIENT_URL`: Allowed frontend origin(s) for strict CORS and CSRF origin checks (default `http://localhost:5173`).
+- `NODE_ENV`: Runtime mode (`development`, `test`, or `production`).
 
 Generate a secure random `JWT_SECRET` using Node.js:
 ```bash
@@ -361,6 +370,9 @@ npm run build --prefix client
 ```
 **Verified Build Result:** `vite build` transformed `133` modules and built `client/dist/` cleanly with zero errors.
 
+### MongoDB Atlas Connectivity
+- Verified `server/.env` loads via `server/config/env.js` regardless of working directory and connects cleanly to MongoDB Atlas (`atlas_connected: true`), with live data persistence verified locally.
+
 ---
 
 ## 15. Postman Collection
@@ -383,7 +395,6 @@ A ready-to-use collection is included at [`postman/ApplyTrack.postman_collection
 
 ## 16. Known Limitations & Future Improvements
 
-- **Live Atlas Verification Pending:** `server/.env` must be configured locally with your MongoDB Atlas connection string before verifying live Atlas persistence.
 - **No Pagination Yet:** `GET /api/applications` returns all matching applications for a user, which works well for personal job searches but would benefit from cursor/page pagination if a user tracks hundreds of applications.
 - **Future Enhancements:** Password reset via email, application deadline/interview reminder notifications, resume version tagging per application, and CSV export.
 
