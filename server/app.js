@@ -2,6 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import authRoutes from './routes/authRoutes.js';
+import applicationRoutes from './routes/applicationRoutes.js';
 import { getAllowedOrigins, verifyCsrfOrigin } from './middleware/csrfMiddleware.js';
 import { errorHandler, notFound } from './middleware/errorMiddleware.js';
 import { ApiError } from './utils/ApiError.js';
@@ -40,6 +41,7 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.use('/api/auth', authRoutes);
+app.use('/api/applications', applicationRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
