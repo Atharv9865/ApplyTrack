@@ -404,11 +404,11 @@ A ready-to-use collection is included at [`postman/ApplyTrack.postman_collection
 
 Code0 VS Code Extension activities are tracked separately in [`CODE0_LOG.md`](CODE0_LOG.md).
 
-- **Current Status:** All 5 activity slots in `CODE0_LOG.md` are marked **Pending** until genuinely executed using the Code0 VS Code Extension. No Code0 sessions have been fabricated or pre-filled.
+- **Current Status:** All 5 Code0 analysis activities are marked **Completed** in `CODE0_LOG.md`.
 
 ---
 
 ## 18. Repository & Deployment Links
 
-- **GitHub Repository:** _[Add your public GitHub repository URL after pushing]_
+- **GitHub Repository:** https://github.com/Atharv9865/ApplyTrack
 - **Live Demo (Optional):** _[Add deployment URL if deployed]_

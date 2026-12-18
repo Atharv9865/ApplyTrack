@@ -27,3 +27,8 @@ server/.cache/
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
+
+# Local Postman workspace files
+.postman/
+postman/collections/
+postman/globals/
