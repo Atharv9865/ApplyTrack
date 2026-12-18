@@ -17,6 +17,13 @@ const corsOptions = {
     }
 
     const allowedOrigins = getAllowedOrigins();
+
+    console.log('CORS DEBUG:', {
+      receivedOrigin: origin,
+      allowedOrigins,
+      clientUrl: process.env.CLIENT_URL,
+    });
+
     if (allowedOrigins.includes(origin)) {
       return callback(null, true);
     }
