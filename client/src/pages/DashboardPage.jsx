@@ -74,7 +74,7 @@ export default function DashboardPage() {
         <StatCard
           label="Total Applications"
           value={stats.total}
-          accentColor="#0f172a"
+          accentColor="var(--stat-total-dot)"
         />
         <StatCard
           label="Applied"

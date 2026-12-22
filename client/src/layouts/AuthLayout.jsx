@@ -1,8 +1,10 @@
 import { Outlet } from 'react-router-dom';
+import ThemeToggle from '../components/ThemeToggle';
 
 export default function AuthLayout() {
   return (
     <div className="auth-shell">
+      <ThemeToggle className="floating-theme-toggle" />
       <div className="auth-container">
         <div className="auth-brand">
           <div className="brand-mark brand-mark-lg" aria-hidden="true">

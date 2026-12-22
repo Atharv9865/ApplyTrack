@@ -15,6 +15,7 @@ body {
   font-size: 15px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  transition: background-color var(--theme-transition), color var(--theme-transition);
 }
 
 a {
@@ -84,7 +85,7 @@ p {
 }
 
 .btn-danger {
-  background-color: var(--danger);
+  background-color: var(--danger-btn);
   color: #ffffff;
 }
 
@@ -113,6 +114,8 @@ p {
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
+  transition: background-color var(--theme-transition), border-color var(--theme-transition),
+    box-shadow var(--theme-transition);
 }
 
 .card-header {
@@ -122,6 +125,7 @@ p {
   gap: 12px;
   padding: 18px 22px;
   border-bottom: 1px solid var(--border-color);
+  transition: border-color var(--theme-transition);
 }
 
 .card-title {
@@ -180,16 +184,26 @@ p {
   padding: 9px 12px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
-  background-color: var(--bg-surface);
+  background-color: var(--bg-input);
   font-size: 14px;
   color: var(--text-primary);
-  transition: border-color var(--transition), box-shadow var(--transition);
+  transition: background-color var(--theme-transition), border-color var(--transition),
+    color var(--theme-transition), box-shadow var(--transition);
+}
+
+.form-control::placeholder {
+  color: var(--text-muted);
+}
+
+.form-control option {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
 }
 
 .form-control:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+  box-shadow: 0 0 0 3px var(--focus-ring);
 }
 
 .form-control.is-invalid {
@@ -211,13 +225,19 @@ p {
 
 .alert-error {
   background-color: var(--danger-soft);
-  border-color: #fecaca;
-  color: var(--danger);
+  border-color: var(--danger-border);
+  color: var(--danger-text);
+}
+
+.alert-success {
+  background-color: var(--success-soft);
+  border-color: var(--success-border);
+  color: var(--success-text);
 }
 
 .alert-info {
   background-color: var(--primary-soft);
-  border-color: #c7d2fe;
+  border-color: var(--primary-border);
   color: var(--primary-text);
 }
 

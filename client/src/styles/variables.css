@@ -1,11 +1,24 @@
 :root {
+  color-scheme: light;
+
   /* Surface & Backgrounds */
   --bg-app: #f8fafc;
+  --bg-secondary: #f1f5f9;
   --bg-surface: #ffffff;
   --bg-subtle: #f1f5f9;
+  --bg-navbar: #ffffff;
+  --bg-input: #ffffff;
+  --bg-table-hover: #f8fafc;
+  --bg-auth: linear-gradient(180deg, #eef2ff 0%, #f8fafc 45%);
   --bg-sidebar: #0f172a;
   --bg-sidebar-hover: #1e293b;
   --bg-sidebar-active: rgba(99, 102, 241, 0.16);
+  --sidebar-border: transparent;
+  --sidebar-divider: rgba(148, 163, 184, 0.14);
+  --bg-modal-backdrop: rgba(15, 23, 42, 0.5);
+  --bg-overlay: rgba(15, 23, 42, 0.45);
+  --bg-toast: #0f172a;
+  --toast-border: transparent;
 
   /* Text */
   --text-primary: #0f172a;
@@ -13,12 +26,16 @@
   --text-muted: #64748b;
   --text-sidebar: #cbd5e1;
   --text-sidebar-active: #ffffff;
+  --stat-total-dot: #0f172a;
 
   /* Primary Indigo Accent */
   --primary: #4f46e5;
   --primary-hover: #4338ca;
   --primary-soft: #eef2ff;
+  --primary-border: #c7d2fe;
   --primary-text: #3730a3;
+  --link-color: #4f46e5;
+  --focus-ring: rgba(79, 70, 229, 0.14);
 
   /* Semantic Status Colors */
   --status-applied-bg: #eff6ff;
@@ -34,10 +51,15 @@
 
   /* Feedback */
   --danger: #dc2626;
+  --danger-btn: #dc2626;
   --danger-hover: #b91c1c;
   --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #dc2626;
   --success: #059669;
   --success-soft: #ecfdf5;
+  --success-border: #a7f3d0;
+  --success-text: #047857;
 
   /* Borders & Shadows */
   --border-color: #e2e8f0;
@@ -53,7 +75,79 @@
   --radius-md: 10px;
   --radius-lg: 14px;
   --transition: 150ms ease;
+  --theme-transition: 220ms ease;
 
   /* Typography */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surface & Backgrounds */
+  --bg-app: #0b1120;
+  --bg-secondary: #111827;
+  --bg-surface: #1f2937;
+  --bg-subtle: #111827;
+  --bg-navbar: #111827;
+  --bg-input: #111827;
+  --bg-table-hover: #172033;
+  --bg-auth: #0b1120;
+  --bg-sidebar: #111827;
+  --bg-sidebar-hover: #1f2937;
+  --bg-sidebar-active: rgba(99, 102, 241, 0.22);
+  --sidebar-border: #374151;
+  --sidebar-divider: #374151;
+  --bg-modal-backdrop: rgba(2, 6, 23, 0.72);
+  --bg-overlay: rgba(2, 6, 23, 0.65);
+  --bg-toast: #1f2937;
+  --toast-border: #374151;
+
+  /* Text */
+  --text-primary: #f9fafb;
+  --text-secondary: #d1d5db;
+  --text-muted: #9ca3af;
+  --text-sidebar: #cbd5e1;
+  --text-sidebar-active: #f9fafb;
+  --stat-total-dot: #9ca3af;
+
+  /* Primary Indigo Accent */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-soft: rgba(79, 70, 229, 0.18);
+  --primary-border: rgba(129, 140, 248, 0.35);
+  --primary-text: #c7d2fe;
+  --link-color: #818cf8;
+  --focus-ring: rgba(99, 102, 241, 0.3);
+
+  /* Semantic Status Colors */
+  --status-applied-bg: rgba(59, 130, 246, 0.16);
+  --status-applied-text: #93c5fd;
+  --status-assessment-bg: rgba(245, 158, 11, 0.16);
+  --status-assessment-text: #fcd34d;
+  --status-interview-bg: rgba(99, 102, 241, 0.2);
+  --status-interview-text: #a5b4fc;
+  --status-selected-bg: rgba(16, 185, 129, 0.16);
+  --status-selected-text: #6ee7b7;
+  --status-rejected-bg: rgba(239, 68, 68, 0.16);
+  --status-rejected-text: #fca5a5;
+
+  /* Feedback */
+  --danger: #f87171;
+  --danger-btn: #dc2626;
+  --danger-hover: #b91c1c;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --danger-border: rgba(248, 113, 113, 0.35);
+  --danger-text: #fca5a5;
+  --success: #10b981;
+  --success-soft: rgba(16, 185, 129, 0.14);
+  --success-border: rgba(52, 211, 153, 0.35);
+  --success-text: #6ee7b7;
+
+  /* Borders & Shadows */
+  --border-color: #374151;
+  --border-strong: #4b5563;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.52);
 }

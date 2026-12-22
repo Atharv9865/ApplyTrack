@@ -1,4 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
+import ThemeToggle from './ThemeToggle';
 import { useAuth } from '../hooks/useAuth';
 
 function resolvePageHeading(pathname) {
@@ -34,7 +35,8 @@ export default function Navbar({ onMenuClick }) {
       </div>
 
       <div className="navbar-right">
-        <Link to="/applications/new" className="btn btn-primary btn-sm">
+        <ThemeToggle />
+        <Link to="/applications/new" className="btn btn-primary btn-sm navbar-add-btn">
           + Add Application
         </Link>
         <span className="navbar-user-chip">{user?.name}</span>

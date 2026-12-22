@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import ThemeToggle from '../components/ThemeToggle';
 import { useAuth } from '../hooks/useAuth';
 
 export default function NotFoundPage() {
@@ -6,6 +7,7 @@ export default function NotFoundPage() {
 
   return (
     <div className="not-found-page">
+      <ThemeToggle className="floating-theme-toggle" />
       <div className="card not-found-card">
         <span className="not-found-code">404</span>
         <h1 className="page-title">Page not found</h1>
